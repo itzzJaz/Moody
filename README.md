@@ -1,4 +1,6 @@
 # Moody
+<img width="279" height="594" alt="Screenshot 2026-05-11 at 10 22 54 PM" src="https://github.com/user-attachments/assets/9d40be70-0605-45a6-8eaf-28d45fb61f11" />
+
 
 Moody is a lightweight SwiftUI app that lifts your mood with small, delightful interactions. It greets you by name, plays a looping “Happy Vibes” soundscape, and fetches an uplifting quote to brighten your day—all wrapped in a clean, colorful interface.
 
@@ -9,6 +11,12 @@ Moody is a lightweight SwiftUI app that lifts your mood with small, delightful i
 • Daily quote fetched asynchronously and displayed in a friendly GroupBox
 • Inline audio playback (play/pause) with a looping “Happy” track
 • Theming with custom colors for a cohesive, cheerful look
+# MOODS IMAGES:
+<img width="279" height="594" alt="Screenshot 2026-05-11 at 10 22 45 PM" src="https://github.com/user-attachments/assets/90d0d519-3eb9-47e1-a860-26b0f3ee2144" />
+<img width="279" height="594" alt="Screenshot 2026-05-11 at 10 23 03 PM" src="https://github.com/user-attachments/assets/9460b11e-22b4-4123-aee2-23d1d2a0885f" />
+<img width="279" height="594" alt="Screenshot 2026-05-11 at 10 22 59 PM" src="https://github.com/user-attachments/assets/5deb4920-50b1-4d39-9c6b-b1581eff9f02" />
+and more...
+
 
 # Tech Highlights
 
